@@ -17,7 +17,7 @@ app.use(express.urlencoded({ extended: true }));
 // =====================================================
 // PASTAS
 // =====================================================
-const FRONTEND_DIR = path.join(__dirname, "../front-end");
+const FRONTEND_DIR = path.join(__dirname, "../frontend");
 const UPLOAD_DIR = path.join(__dirname, "uploads");
 const DB_FILE = path.join(__dirname, "db.json");
 
